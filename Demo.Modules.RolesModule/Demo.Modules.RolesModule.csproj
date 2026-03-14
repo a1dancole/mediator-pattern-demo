@@ -9,7 +9,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <PackageReference Include="MediatR" Version="7.0.0" />
     <PackageReference Include="SimpleInjector.Packaging" Version="4.7.1" />
   </ItemGroup>
